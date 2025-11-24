@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <!-- chrset is Attribute and utf support all world languages  لغة ترميز كل اللغات والنصوص-->
+    <meta name="describtion"
+        content="A simple webpage to introduce myself. This project helps beginners learn how to structure content with HTML elements such as headings, paragraphs, images, and links." />
+    <meta name="author" content="Anwar" /> <!-- to define the author of the page -->
+    <meta name="copyright" content="this is my own page" />
+    <meta name="keywords" content="Books , Reading"> <!-- to help in search engines but it is old  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- to make the page responsive also in mobile -->
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css"> <!-- to link css file -->
+</head>
+
+<body>
+    <div class="parent">
+        <h1 class="h1">Anwar Abotaleb</h1>
+        <!-- <div class="s">s</div> -->
+        <h2 class="signup">Sign up</h2>
+        <p>it`s not long before you embark on this journey!</p>
+        <form method="post">
+            <label for="email" class="email">E-mail</label>
+            <input class="inpmail" type="email" name="mail" id="email" placeholder="name@abc.com" required>
+            <label for="pass" class="pass">Password</label>
+            <input class="inppass" type="password" name="pass" id="pass" placeholder="8+ (a, A, 1, #)" maxlength="20"
+                minlength="5" required>
+            <input class="inpcheck" type="checkbox" name="check" id="check" required>
+            <label class="check" for="check">I`ve read and agree with T&C</label>
+            <button>Create an Account</button>
+            <h6>Already have an account? <a href="signin.com">sign in</a></h6>
+            <div class="lock">🔒</div>
+            <div class="sign">@</div>
+        </form>
+    </div>
+
+</body>
+
+</html>
